@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Student Academic Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">STUDENT WORKSPACE</p>
+      <h1>Academic Planner</h1>
+      <p class="subtitle">Plan your study sessions, assignments and exams.</p>
+    </div>
+    <div class="today" id="todayLabel"></div>
+  </header>
+
+  <main class="container">
+    <section class="stats">
+      <article class="stat-card"><span>Total tasks</span><strong id="totalCount">0</strong></article>
+      <article class="stat-card"><span>Pending</span><strong id="pendingCount">0</strong></article>
+      <article class="stat-card"><span>Completed</span><strong id="completedCount">0</strong></article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">GET THINGS DONE</p>
+          <h2>Add a new task</h2>
+        </div>
+      </div>
+      <form id="taskForm" class="task-form">
+        <label>
+          Task title
+          <input id="taskTitle" type="text" placeholder="e.g. Revise Java loops" required maxlength="80">
+        </label>
+        <label>
+          Type
+          <select id="taskType">
+            <option value="Study">Study</option>
+            <option value="Assignment">Assignment</option>
+            <option value="Exam">Exam</option>
+          </select>
+        </label>
+        <label>
+          Due date
+          <input id="taskDate" type="date" required>
+        </label>
+        <button type="submit">Add task</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="tasks-heading">
+        <div>
+          <p class="eyebrow">YOUR SCHEDULE</p>
+          <h2>My tasks</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="pending">Pending</button>
+          <button class="filter" data-filter="completed">Completed</button>
+        </div>
+      </div>
+      <div id="taskList" class="task-list">
+        <p class="empty">No tasks yet. Add your first task above.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Smart Student Academic Planner · Built with HTML, CSS and JavaScript</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
