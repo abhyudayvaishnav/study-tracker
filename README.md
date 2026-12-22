@@ -1,45 +1,62 @@
-# Smart Student Academic Planner
+# 📚 Smart Student Academic Planner
 
-A beginner-friendly student planner made using **HTML, CSS and JavaScript**.
+A simple and interactive web application that helps students organize their academic tasks, assignments, and exam schedules in one place.
 
-## Features
+## 🚀 Live Demo
 
-- Add daily study tasks, assignments and exam dates.
-- Set a due date for every task.
+**[Click here to test the project](https://abhyudayvaishnav.github.io/study-tracker/)**
+
+Open the link and try adding your own study tasks!
+
+## ✨ Features
+
+- Add study tasks and assignments.
+- Set due dates for tasks.
 - Mark tasks as completed or pending.
-- Delete tasks that are no longer needed.
-- Filter tasks by All, Pending and Completed.
-- View total, pending and completed task counts.
-- Save tasks in the browser using Local Storage.
+- Delete tasks when they are no longer needed.
+- Filter tasks by All, Pending, and Completed.
+- View total, pending, and completed task counts.
+- Automatically saves tasks using browser Local Storage.
 
-## Project structure
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Browser Local Storage
+
+## 💻 Run Locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/abhyudayvaishnav/study-tracker.git
+   ```
+
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+## 📂 Project Structure
 
 ```text
-smart-student-academic-planner/
+study-tracker/
+│
 ├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
+├── style.css
+├── script.js
 └── README.md
 ```
 
-## How to run
+## 🎯 Project Purpose
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in a web browser.
-4. Add a task using the form.
+This project was built to practice front-end web development and JavaScript fundamentals while creating something useful for students.
 
-No installation or server is required.
+## 👨‍💻 Developer
 
-## Technologies used
+**Abhyuday Narayan Vaishnav**
 
-- HTML – page structure
-- CSS – design and responsive layout
-- JavaScript – task features and interactions
-- Local Storage – saves tasks in the browser
+- GitHub: [@abhyudayvaishnav](https://github.com/abhyudayvaishnav)
 
-## Note
+---
 
-Tasks are stored in the browser on the device where the project is opened. Clearing browser data may remove saved tasks.
+⭐ If you find this project useful, consider giving the repository a star!
